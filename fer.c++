@@ -2,13 +2,13 @@
 using namespace std;
 
 int main(){
-    char name[100];
-    int edad;
-    cout<<"Ingrese su nombre: ";
-    cin>>name;
-    cout<<"Ingrese su edad: ";
-    cin>>edad;
-    cout<<"Su nombre es: "<<name<<", ";
-    cout<<"su edad es: "<<edad<<endl;
-    return 0;
+   float num;
+   int put(1);
+   cout<<"Ingrese su numero: ";
+   cin>>num;
+   while(put<=10){
+    cout<<num<<" x "<<put<<" = "<<num*put<<endl;
+    put+=1;
+   }
+   
 }
