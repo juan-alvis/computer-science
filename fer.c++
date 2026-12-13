@@ -2,13 +2,24 @@
 using namespace std;
 
 int main(){
-   float num;
-   int put(1);
-   cout<<"Ingrese su numero: ";
-   cin>>num;
-   while(put<=10){
-    cout<<num<<" x "<<put<<" = "<<num*put<<endl;
-    put+=1;
-   }
-   
+   int posi = 0;
+   int nega = 0;
+   int cero = 0;
+   int num;
+   cout<<"Ingrese 5 numeros";
+   for(int i=1; i<=5; i++){
+      cout<<"Ingrese el numero "<<i<<":";
+      cin>>num;
+      if(num>0){
+         posi++;
+      }
+      else if(num=0){
+         cero++;
+      else{
+         nega++;
+      }
+      }
+   }
+   cout<<"Positivos: "<<posi<<"Negativos: "<<nega<<"Ceros: "<<cero;
+   return 0;
 }
